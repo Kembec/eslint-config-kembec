@@ -2,3 +2,4 @@ coverage/
 commit.log
 node_modules/
 .github/
+bun.lock
